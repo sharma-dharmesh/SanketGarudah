@@ -1,0 +1,21 @@
+#Virtual environment
+venv/
+
+#Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+#Envrionment variables
+.env
+*.env
+
+#OS files
+.DS_Store
+Thumbs.db
+
+#IDE files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
